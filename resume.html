@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>{{ name }}'s Resume</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 40px; background-color: #f4f4f9; }
+        .resume { max-width: 600px; background: white; padding: 30px; border-radius: 8px; margin: auto; box-shadow: 0 0 10px rgba(0,0,0,0.1); }
+        h1 { margin-bottom: 5px; color: #333; }
+        .contact { color: #666; margin-bottom: 20px; }
+        .section-title { border-bottom: 2px solid #333; padding-bottom: 5px; margin-top: 20px; color: #333; }
+        p { line-height: 1.6; color: #555; }
+    </style>
+</head>
+<body>
+    <div class="resume">
+        <h1>{{ name }}</h1>
+        <div class="contact">
+            Email: {{ email }} | Phone: {{ phone }}
+        </div>
+
+        <h3 class="section-title">Summary</h3>
+        <p>{{ summary }}</p>
+
+        <h3 class="section-title">Skills</h3>
+        <p>{{ skills }}</p>
+
+        <h3 class="section-title">Experience</h3>
+        <p>{{ experience }}</p>
+
+        <h3 class="section-title">Education</h3>
+        <p>{{ education }}</p>
+    </div>
+</body>
+</html>
